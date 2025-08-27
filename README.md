@@ -8,6 +8,4 @@ Features
 - Converts to the other scale
 - Handles invalid input gracefully
 
- How to Run
-bash
-python task1_temperature_converter.py
+
